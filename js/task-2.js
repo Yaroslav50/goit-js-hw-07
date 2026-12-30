@@ -24,3 +24,11 @@ const images = [
     alt: 'Lighthouse Coast Sea',
   },
 ];
+
+const gallery = document.querySelector('ul.gallery');
+const markup = images
+  .map(image => {
+    return `<li><img src='${image.url}' alt='${image.alt}'></li>`;
+  })
+  .join('');
+gallery.innerHTML = markup;
