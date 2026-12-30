@@ -1,4 +1,4 @@
-'use strtict';
+'use strict';
 // const categories = document.querySelector('ul#categories');
 // console.log(categories);
 const liItems = document.querySelectorAll('li.item');
