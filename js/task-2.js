@@ -32,3 +32,13 @@ const markup = images
   })
   .join('');
 gallery.innerHTML = markup;
+
+const galleryItems = document.querySelectorAll('.gallery li');
+galleryItems.forEach(item => item.classList.add('gallery-item'));
+
+const pictures = document.querySelectorAll('img');
+pictures.forEach(item => {
+  item.classList.add('item-image');
+  item.style.width = '360px';
+  item.style.height = '300px';
+});

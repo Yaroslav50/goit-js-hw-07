@@ -53,3 +53,16 @@ body {
   width: 360px;
 }
 /* task-2 */
+.gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 48px 24px;
+  flex-wrap: wrap;
+}
+.gallery-item {
+}
+.item-image {
+  object-fit: cover;
+}
+/* task-3 */
